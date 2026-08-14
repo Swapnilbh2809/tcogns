@@ -1,0 +1,8 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap');
+@import "tailwindcss";
+
+:root { font-family: Inter, system-ui, sans-serif; background: #080909; color: #f4f3ef; }
+html { scroll-behavior: smooth; }
+body { margin: 0; min-width: 320px; background: #080909; }
+button, input, textarea { font: inherit; }
+::selection { background: #6ee7b7; color: #000; }
